@@ -1,0 +1,14 @@
+A sharp expansion bound in an E_{8(8)} field theory with a field-dependent Lorentzian metric
+Stephan Gilles, Independent Researcher, Germany. ORCID 0009-0006-6333-4253
+
+gilles-2026-sharp-expansion-bound-e8.pdf               the paper
+gilles-2026-sharp-expansion-bound-e8-latex-source.zip  LaTeX source with figure data and scripts
+verify_algebra.py     checks of the E8 algebra, field equations and identities (numpy)
+verify_cosmology.py   symbolic and numerical checks of the expansion bound (numpy, sympy)
+
+Run:  python verify_algebra.py
+      python verify_cosmology.py
+Each takes up to about two minutes and needs about 1 GB of memory.
+Tested with Python 3.12.
+
+Preprint, not peer reviewed. The use of AI tools is described in the paper.
